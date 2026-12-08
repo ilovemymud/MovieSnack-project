@@ -2,7 +2,7 @@
 // USE_MOCK = true — работаем на заглушках; false — реальный API друга.
 const API = {
   BASE_URL: "/api",
-  USE_MOCK: true,
+  USE_MOCK: false,
 
   async request(path, { method = "GET", body } = {}) {
     if (API.USE_MOCK) return Mock.handle(method, path, body);
